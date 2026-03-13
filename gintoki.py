@@ -54,7 +54,7 @@ def main():
     )
     parser.add_argument(
         "--payloads",
-        default="payload.txt",
+        default="examples/payload.txt",
         help="File with fuzzing payloads",
     )
     parser.add_argument(
@@ -96,8 +96,8 @@ def main():
     if args.url:
         headers = Utils.load_json(args.headers) if args.headers else {}
         params = Utils.load_json(args.params) if args.params else {}
-        if not headers and os.path.exists("headers.txt"):
-            with open("headers.txt") as f:
+        if not headers and os.path.exists("examples/headers.txt"):
+            with open("examples/headers.txt") as f:
                 for line in f:
                     if ":" in line:
                         k, v = line.strip().split(":", 1)

@@ -2,7 +2,7 @@
 
 ## Single URL
 
-With key:value headers (uses `headers.txt` in current dir when no `--headers`):
+With key:value headers (uses `examples/headers.txt` when no `--headers`):
 
 ```bash
 # Place headers.txt in project root, then:

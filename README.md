@@ -40,10 +40,10 @@ usage: gintoki.py [-h] [--url URL] [--method METHOD] [--headers HEADERS]
 |--------|-------------|
 | `--url` | Target URL |
 | `--method` | HTTP method (default: GET) |
-| `--headers` | JSON file with headers (or use `headers.txt` key:value in project root) |
+| `--headers` | JSON file with headers (or omit to use `examples/headers.txt` key:value) |
 | `--params` | JSON file with request body/query params |
 | `--batch` | Batch file: `URL\|METHOD\|HEADERS_FILE\|PARAMS_FILE` per line |
-| `--payloads` | Payload file (default: payload.txt), supports `{{param}}` placeholder |
+| `--payloads` | Payload file (default: examples/payload.txt), supports `{{param}}` placeholder |
 | `--concurrency` | Concurrent URL workers (default: 5) |
 | `--verbose` | Verbose request/response logging |
 | `--proxy` | Proxy URL (e.g. http://127.0.0.1:8080) |
@@ -57,7 +57,7 @@ python gintoki.py --url "https://api.example.com/v1/endpoint" \
     --headers examples/headers.json --params examples/params.json
 ```
 
-Headers can also be key:value format in `headers.txt` (used automatically when `--headers` is omitted).
+Headers can also be key:value format in `examples/headers.txt` (used automatically when `--headers` is omitted).
 
 **Batch mode:**
 

@@ -1,4 +1,0 @@
-https://api.example.com/v1/udf/real/config|GET|headers.txt|
-https://api.example.com/v1/user/price-alert|GET|headers.txt|
-https://api.example.com/v1/user/verification/credit-card|GET|headers.txt|
-https://api.example.com/v1/user/price-alert|POST|headers.txt|alert_params.json
