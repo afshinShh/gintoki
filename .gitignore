@@ -1,0 +1,6 @@
+env/
+__pycache__/
+*.pyc
+api_fuzz_report.txt
+*.log
+.DS_Store

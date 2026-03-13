@@ -1,0 +1,17 @@
+
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:142.0) Gecko/20100101 Firefox/142.0
+Accept: application/json, text/plain, */*
+Accept-Language: en-US,fa-IR;q=0.8,fa;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate, br, zstd
+Authorization: Bearer 53a625HhUhhnyrV28ZEGl5Aed35hhDlNfY11u9iLhVDf8st4whbDwTo6grKfD1TDFhvFXcD
+x-platform: web
+ngsw-bypass: 1
+x-version: 307
+Origin: https://my.example.com
+Alt-Used: api.example.com
+Connection: keep-alive
+Referer: https://my.example.com/
+Cookie: ph_phc_SYqoAKpL31yJK7bfIir3LAs1jW52y9Zb6zdRaly3mNx_posthog=%7B%22distinct_id%22%3A%2201986b4b-b163-7417-8909-463f55c09491%22%2C%22%24sesid%22%3A%5B1754157932244%2C%2201986bf5-ded4-7b79-87af-da2383f99db8%22%2C1754157932244%5D%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22https%3A%2F%2Fwww.example.com%2F%22%2C%22u%22%3A%22https%3A%2F%2Fmy.example.com%2Fuser%2Fsign-up%22%7D%7D; XSRF-TOKEN=eyJpdiI6ImE3SlFnYURFYkV1REVCYUZxNGhuRGc9PSIsInZhbHVlIjoiNGZacEdLRGlUS0ZUeWJYcnF2R25iSFRiWHdqT09ya01zRFRpS3N1bms4aTdWNXU4QjIra0ttVkNiak1IMXdLZGt0Vm9laitBam13ODdSRHNPSzNiY3d5QTc2aDZFbnFicUNreG5ZamZvUXc4S1NkZ3I4SUhKQW9FajZpR25DVE4iLCJtYWMiOiJhZmM0MzMyZDYzZWI2MmE2NTM2ZjYzZmQxMDdhOTU2M2I5ZWQyMDg4YzAzZjllOWRlYjg5YWUzZWFmM2FhZGNlIiwidGFnIjoiIn0%3D; example_session=eyJpdiI6IkNyVXpURUR0ckd2bDB4aXhuRXJJSlE9PSIsInZhbHVlIjoieW9DK2ZuRWhOSjVFSmNsNlM0OThWMTEwRWtqWEZTdjNMRzBHS1NoV2IreU5EcHBCQnRDTW1xN2lSRVg2aWVaL0pIM0ZRendDVm8rUEZ4eEJ4Q3Jqc2txUzdRN3owOWxIZXdyTDlWcXVLY2tmL2J6UldZV1REdmFMZG91TldybnEiLCJtYWMiOiI3OWY0N2YxNjBlODE2NzJiZjk3NzRmOTc4MWEzNTRjMzg0ZmY4MjY0ZDdjMTcxMDI2OTc0NTdmMTU0Mzg3MDU1IiwidGFnIjoiIn0%3D; __hhJRh2Sex8JP=cxrF2fkhXc2xhr0VhvRyPhEYurU8ch6G; logged_in=true; ph_phc_IJrsaXElFg2TCfyABEB8Cd3tLMID3gRxxU6KiCF3AI1_posthog=%7B%22distinct_id%22%3A%22sjz9gf%22%2C%22%24sesid%22%3A%5B1767224985878%2C%22019b76d1-4916-75b8-9fe0-a90a5c9e296d%22%2C1767224985878%5D%2C%22%24epp%22%3Atrue%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fmy.example.com%2Fuser%2Fstart%22%7D%7D
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-site

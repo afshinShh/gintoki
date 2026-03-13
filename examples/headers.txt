@@ -1,0 +1,5 @@
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) Gecko/20100101 Firefox/120.0
+Accept: application/json, text/plain, */*
+Accept-Language: en-US,en;q=0.9
+Authorization: Bearer YOUR_TOKEN_HERE
+Content-Type: application/json

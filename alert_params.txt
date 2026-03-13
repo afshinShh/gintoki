@@ -1,0 +1,11 @@
+{
+  "name": "FUZZ_TEST",
+  "market_id": 8,
+  "enabled": true,
+  "alert_type": "moving_up",
+  "trigger_price": 1000,
+  "trigger_only_once": true,
+  "expire_at": "2026-05-03 12:05:03",
+  "notify_type": ["sms"],
+  "percent": 50
+}

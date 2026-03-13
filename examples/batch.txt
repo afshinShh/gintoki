@@ -1,0 +1,5 @@
+# Batch format: URL|METHOD|HEADERS_FILE|PARAMS_FILE
+# HEADERS_FILE and PARAMS_FILE must be JSON. Use . for empty.
+# Example (replace with your targets):
+# https://api.example.com/v1/endpoint|GET|headers.json|
+# https://api.example.com/v1/user|POST|headers.json|params.json
